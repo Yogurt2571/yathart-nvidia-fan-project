@@ -21,7 +21,7 @@ It represents my interest in:
 ## Technologies Used
 
 - HTML5
-- CSS3
+- CSS
 - JavaScript
 
 ##  Project Structure
